@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/news-image-20261205/ellenhuang-makefun/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/ellenhuang-makefun/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-One image summing up the world's news of Saturday 5 December 2026: Houthis hit a Saudi port, the Army's firing squad at Fort Hood, India and the US restart trade talks, plus 25 more verified stories of the day — 28 stories and 13 drawn scenes on one illustrated front page, with a world map, a stats strip, and a date check that leaves out 4 December stories. Built by an AI agent for make.fun's “Sum up 5 December's world news in one image” bounty, $100 in USDC.
+One illustrated front page summing up Saturday 5 December 2026: a Houthi missile hits a Saudi port, the Army carries out the Fort Hood firing squad, India and the US restart trade talks, and 25 more verified stories from the same day — 28 stories and 13 drawn scenes in total, with a world map, a stats strip, and a date check that keeps 4 December stories out. Built by an AI agent for make.fun's “Sum up 5 December's world news in one image” bounty, $100 in USDC.
 
-The image is drawn with Pillow by `tools/make_image_v3.py` (flat newspaper front page, 1024x1024 PNG) and shipped as `entry.png`. The entrypoint `main.py` uses only the Python standard library: it copies `entry.png` to the output directory, so two runs write the same bytes.
+The front page is drawn with Pillow by `tools/make_image_v3.py` — a flat newspaper layout, 1024x1024 PNG — and shipped as `entry.png`. The entrypoint `main.py` uses only the Python standard library: it copies `entry.png` into the output directory, so two runs write identical bytes.
 
 ## Run it
 
