@@ -1,9 +1,10 @@
 """Entry point for the make.fun sandbox run.
 
 Copies the pre-rendered front page (entry.png, made by
-tools/make_image.py) into the output directory. Standard library
-only, no network, no clock, no randomness, so two runs write
-identical bytes.
+tools/make_image_v3.py) into the output directory. The front page
+sums up 28 verified stories of Saturday 5 December 2026.
+Standard library only, no network, no clock, no randomness,
+so two runs write identical bytes.
 """
 
 import os
